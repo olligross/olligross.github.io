@@ -231,5 +231,9 @@ var addressPoints = [
   [
     "Applied & Interdisciplinary Mathematics Seminar, University of Michigan - November 2026 - Geometry for Physics Simulation - Ann Arbor, MI, USA",
     42.275452757832596, -83.73538094647562
+  ],
+  [
+    "Analysis, Dynamics & Applications seminar, University of Arizona - December 2026 - Tucson, AZ, USA",
+    32.229320322676905, -110.95310054068958
   ]
 ];
