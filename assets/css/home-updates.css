@@ -15,14 +15,9 @@
 .home-updates .compact-entry strong { font-weight: normal; }
 .home-updates .compact-entry strong.event-role { font-weight: 700; }
 .home-updates .more-link { font-size: .68em; margin: 12px 0 0; }
-.home-updates .job-market-note { display: flex; gap: 14px; align-items: baseline; margin: 24px 0 0; padding: 12px 16px; border-left: 3px solid #398298; background: rgba(57,130,152,.065); color: #398298; font-size: .75em; line-height: 1.5; }
-.home-updates .job-market-note > strong { white-space: nowrap; }
-.home-updates .job-market-note a { color: #398298; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 @media (max-width: 700px) {
   .home-updates .updates-columns { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
   .home-updates > p { font-size: .9em; }
-  .home-updates .job-market-note { display: block; }
-  .home-updates .job-market-note > strong { display: block; margin-bottom: 4px; }
 }
